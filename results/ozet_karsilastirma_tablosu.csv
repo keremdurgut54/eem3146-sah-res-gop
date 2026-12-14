@@ -1,0 +1,4 @@
+Strateji,GOP_Geliri_M_TL,Dengesizlik_Mahsup_M_TL,Ceza_Tutari_M_TL,Net_Gelir_M_TL,Mutlak_Dengesizlik_GWh,MAE_MWh,RMSE_MWh
+Baz Senaryo (48s Gecikmeli),824.52,-108.04,38.56,677.92,277.9,31.72,41.99
+Nokta Tahmin Teklifi,832.25,-109.87,34.94,687.44,251.54,28.71,34.77
+Optimize Edilmiş Teklif,907.59,-184.32,36.11,687.17,259.39,29.61,35.46
